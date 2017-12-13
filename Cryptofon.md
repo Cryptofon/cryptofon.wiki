@@ -10,5 +10,5 @@ The following features set it apart from competing Standards:
 * Integrateable into practically any existing communication network or system: fully agnostic to underlying infrastructure!
 
 Competing Standards:
-* [https://de.wikipedia.org/wiki/Cryptophon](Cryptofon) [Development ceased after [http://www.tronland.net/](sole maintainer was murdered)]
-* [http://www.cryptophone.de/](GSMK CryptoPhone) [single vendor solution, not open-source / public specification]
+* [https://de.wikipedia.org/wiki/Cryptophon](Cryptofon) - Development ceased after [http://www.tronland.net/](sole maintainer was murdered)
+* [http://www.cryptophone.de/](GSMK CryptoPhone) - single vendor solution, not open-source / public specification
