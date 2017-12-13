@@ -17,9 +17,11 @@ Competing Standards:
 
 * [GSMK CryptoPhone](http://www.cryptophone.de/) - single vendor solution, not open-source / public specification.
 
-* [SCIP](https://en.wikipedia.org/wiki/Secure_Communications_Interoperability_Protocol) - uses [MELP / MELPe](https://en.wikipedia.org/wiki/Mixed-excitation_linear_prediction) Vocoder and is de-facto restricted to the U.S.-Government.
+* [SCIP](https://en.wikipedia.org/wiki/Secure_Communications_Interoperability_Protocol) - uses [MELP / MELPe](https://en.wikipedia.org/wiki/Mixed-excitation_linear_prediction) Vocoder and is de-facto restricted to the U.S.-Government. It suceeded [STU-III](https://en.wikipedia.org/wiki/STU-III).
 
 * [H.323](https://en.wikipedia.org/wiki/H.323) makes encryption optionally, and requires ISDN- or faster bandwiths.
+
+* [VoIP](https://en.wikipedia.org/wiki/Voice_over_IP) solutions may be easy to implement, but are [hard to secure](https://en.wikipedia.org/wiki/Voice_over_IP#Security). While [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol) & [ZRTP](https://en.wikipedia.org/wiki/ZRTP) may offer sufficient transport security, they require a [Gateway](https://en.wikipedia.org/wiki/VoIP_gateway) per design, which makes [denying access](https://en.wikipedia.org/wiki/Deep_packet_inspection) and [spying on users](https://en.wikipedia.org/wiki/Mass_surveillance) easy to achieve.
 
 
 Competing Solutions:
