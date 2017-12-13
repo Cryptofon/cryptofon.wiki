@@ -9,12 +9,24 @@ The following features set it apart from competing Standards:
 * point-to-point - system: Conferencing and direct connections work transparently on the device.
 * Integrateable into practically any existing communication network or system: fully agnostic to underlying infrastructure!
 
+
+
 Competing Standards:
+
 * [Cryptofon](https://de.wikipedia.org/wiki/Cryptophon) - Development ceased after [sole maintainer was murdered](http://www.tronland.net/). Also it required [ISDN](https://en.wikipedia.org/wiki/Integrated_Services_Digital_Network) lines to operate on.
+
 * [GSMK CryptoPhone](http://www.cryptophone.de/) - single vendor solution, not open-source / public specification.
+
 * [SCIP](https://en.wikipedia.org/wiki/Secure_Communications_Interoperability_Protocol) - uses [MELP / MELPe](https://en.wikipedia.org/wiki/Mixed-excitation_linear_prediction) Vocoder and is de-facto restricted to the U.S.-Government.
+
 * [H.323](https://en.wikipedia.org/wiki/H.323) makes encryption optionally, and requires ISDN- or faster bandwiths.
 
 
-* [Signal](https://en.wikipedia.org/wiki/Signal_(software)) requires the Users to have a phone that is used to sent unencrypted verification codes to. While it has open-sorced the code for server and clients, they rely on non-free code as well as do not support using own servers, making it a single-vendor & sigle-provier only software/service solution.
+Competing Solutions:
+
+* [Signal](https://en.wikipedia.org/wiki/Signal_(software)) requires the Users to have a phone that is used to sent unencrypted verification codes to - which can be considered [obviously unsafe](https://en.wikipedia.org/wiki/GSM#GSM_security), since it's relatively cheap and easy to [attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack).
+While it has open-sorced the code for server and clients, they rely on non-free code as well as do not support using own servers, making it a single-vendor & sigle-provier only software/service solution.
+
 * [Discord](https://en.wikipedia.org/wiki/Discord_(software)) may offer anonymity, but suffers serious problems mostly caused by the fact that it is a single-vendor & single-provider solution.
+
+* [Mumble](https://en.wikipedia.org/wiki/Mumble_(software)) may offer [perfect forward secrecy](https://en.wikipedia.org/wiki/Forward_secrecy), but it still requires UDP/IP-connectivity at reasonable speed [ >64 kbit/s up- & downlink], which can't be guaranteed on [artifically slowed mobile networks](https://en.wikipedia.org/wiki/Bandwidth_cap), which also suffer from having [no net neutrality](https://en.wikipedia.org/wiki/Net_neutrality#By_issue).
