@@ -5,7 +5,7 @@ This project aims to standardize and reference-implement the Cryptofon Standard,
 The following planned features set it apart from competing Standards:
 * 100% open-source specification, including all it's components in reference implementation.
 * not a single-vendor / single-provider solution (!!!)
-* narrowband-centric: Only 2400 bit/s up- and downlink are required [this includes an FEC 3/4], which in theory will allow deployment on slow infrastructure such as [V.32](https://en.wikipedia.org/wiki/List_of_ITU-T_V-series_recommendations),[CSD](https://en.wikipedia.org/wiki/Circuit_Switched_Data), [X.25](https://en.wikipedia.org/wiki/X.25) and even [Iridium](https://en.wikipedia.org/wiki/Iridium_Communications#Voice_and_data_calls).
+* narrowband-centric: Only 2400 bit/s up- and downlink are required [this includes an FEC 3/4], which in theory will allow deployment on slow infrastructure such as [V.32](https://en.wikipedia.org/wiki/List_of_ITU-T_V-series_recommendations), [CSD](https://en.wikipedia.org/wiki/Circuit_Switched_Data), [X.25](https://en.wikipedia.org/wiki/X.25) and even [Iridium](https://en.wikipedia.org/wiki/Iridium_Communications#Voice_and_data_calls).
 * point-to-point - system: Conferencing and direct connections work transparently on the device.
 * Integrateable into practically any existing communication network or system: fully agnostic to underlying infrastructure, enabling it's use in radio, packet- [by encapsulation] and/or line-oriented networks.
 
