@@ -21,7 +21,7 @@ Competing Standards:
 
 * [H.323](https://en.wikipedia.org/wiki/H.323) makes encryption optionally, and requires ISDN- or faster bandwiths.
 
-* [VoIP](https://en.wikipedia.org/wiki/Voice_over_IP) solutions may be easy to implement, but are [hard to secure](https://en.wikipedia.org/wiki/Voice_over_IP#Security). While [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol) & [ZRTP](https://en.wikipedia.org/wiki/ZRTP) may offer sufficient transport security, they require a [Gateway](https://en.wikipedia.org/wiki/VoIP_gateway) per design, which makes [denying access](https://en.wikipedia.org/wiki/Deep_packet_inspection) and [spying on users](https://en.wikipedia.org/wiki/Mass_surveillance) easy to achieve.
+* [VoIP](https://en.wikipedia.org/wiki/Voice_over_IP) solutions may be easy to implement, but are [hard to secure](https://en.wikipedia.org/wiki/Voice_over_IP#Security). While [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol) & [ZRTP](https://en.wikipedia.org/wiki/ZRTP) may offer sufficient transport security, they require a [Gateway](https://en.wikipedia.org/wiki/VoIP_gateway) per design, which makes [denying access](https://en.wikipedia.org/wiki/Deep_packet_inspection) and [spying on users](https://en.wikipedia.org/wiki/Mass_surveillance) easy to achieve. Providers of Servers and Services may be [forced](https://en.wikipedia.org/wiki/Lawful_interception) to grant bulk and automatized access to it's [core network](https://en.wikipedia.org/wiki/Backbone_network) and subscriber account data. [Here's a good legal example](https://dejure.org/gesetze/TKG/110.html). Needless to say that this has been [exploited](https://en.wikipedia.org/wiki/Operation_Eikonal) by governments.
 
 
 Competing Solutions:
