@@ -3,12 +3,18 @@ Welcome to the Cryptofon Project!
 This project aims to standardize and reference-implement the Cryptofon Standard, which aims to provide narrowband voice, message and data exchange.
 
 The following features set it apart from competing Standards:
-* 100% open-source specification, including all it's components
+* 100% open-source specification, including all it's components in reference implementation.
 * not a single-vendor / single-provider solution (!!!)
 * narrowband-centric: only 2400 bit/s up- and downlink are required [this includes an FEC 3/4]
 * point-to-point - system: Conferencing and direct connections work transparently on the device.
 * Integrateable into practically any existing communication network or system: fully agnostic to underlying infrastructure!
 
 Competing Standards:
-* [Cryptofon](https://de.wikipedia.org/wiki/Cryptophon) - Development ceased after [http://www.tronland.net/](sole maintainer was murdered)
-* [GSMK CryptoPhone](http://www.cryptophone.de/) - single vendor solution, not open-source / public specification
+* [Cryptofon](https://de.wikipedia.org/wiki/Cryptophon) - Development ceased after [sole maintainer was murdered](http://www.tronland.net/). Also it required [ISDN](https://en.wikipedia.org/wiki/Integrated_Services_Digital_Network) lines to operate on.
+* [GSMK CryptoPhone](http://www.cryptophone.de/) - single vendor solution, not open-source / public specification.
+* [SCIP](https://en.wikipedia.org/wiki/Secure_Communications_Interoperability_Protocol) - uses [MELP / MELPe](https://en.wikipedia.org/wiki/Mixed-excitation_linear_prediction) Vocoder and is de-facto restricted to the U.S.-Government.
+* [H.323](https://en.wikipedia.org/wiki/H.323) makes encryption optionally, and requires ISDN- or faster bandwiths.
+
+
+* [Signal](https://en.wikipedia.org/wiki/Signal_(software)) requires the Users to have a phone that is used to sent unencrypted verification codes to. While it has open-sorced the code for server and clients, they rely on non-free code as well as do not support using own servers, making it a single-vendor & sigle-provier only software/service solution.
+* [Discord](https://en.wikipedia.org/wiki/Discord_(software)) may offer anonymity, but suffers serious problems mostly caused by the fact that it is a single-vendor & single-provider solution.
